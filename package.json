@@ -30,7 +30,7 @@
     "@types/node": "^26.6.5",
     "@types/xast": "^2.0.4",
     "eol": "^0.10.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.0.4"
   }
 }
